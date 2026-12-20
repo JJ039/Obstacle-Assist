@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "emil-design-eng": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "computedHash": "1670ffcbb68dba2779efa35ccef739b3966874d404ea2ad2f65310cdd42cba75"
+    }
+  }
+}
