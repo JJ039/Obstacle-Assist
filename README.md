@@ -1,8 +1,8 @@
 ﻿# Obstacle Assist
 
-An experimental browser demo that recognises everyday objects in a camera feed and provides visual highlights and spoken cautions. It runs on your device with TensorFlow.js and COCO-SSD; there is no application backend, database, or API key.
+An experimental browser demo that recognises everyday objects in a camera feed and provides visual highlights and spoken cautions.
 
-**This is a stationary demonstration, not a certified navigation aid.** It can miss objects and hazards. It does not estimate distance, establish path clearance, or tell you when it is safe to move. Keep your usual mobility aid and test while stationary or with a sighted helper.
+**This is a stationary demonstration** 
 
 ## Live demo
 
