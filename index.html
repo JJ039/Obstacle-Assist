@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101714">
+  <meta name="description" content="An experimental, on-device object detection demo with spoken alerts.">
+  <title>Obstacle Assist — Camera demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <a class="brand" href="./" aria-label="Obstacle Assist home"><span class="brand-mark" aria-hidden="true">◈</span> Obstacle Assist</a>
+      <span class="badge">Experimental demo</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">ON-DEVICE OBJECT DETECTION</p>
+      <h1 id="title">A little more awareness.<br><span>A stationary camera demo.</span></h1>
+      <p class="intro-copy">Explore how your camera recognises everyday objects, with visual highlights and spoken alerts.</p>
+    </section>
+    <aside class="notice" aria-label="Safety information">
+      <span class="notice-icon" aria-hidden="true">!</span>
+      <div><strong>A demo, never a navigation aid.</strong><p>Objects and hazards may be missed. Size is not distance. Keep your usual mobility aid and test only while stationary or with a sighted helper.</p></div>
+    </aside>
+    <div class="workspace">
+      <section class="camera-card" aria-labelledby="camera-title">
+        <div class="card-heading"><h2 id="camera-title">Camera preview</h2><span class="camera-state" id="camera-state">Camera off</span></div>
+        <div class="view" aria-hidden="true">
+          <video id="video" autoplay muted playsinline></video>
+          <canvas id="overlay"></canvas>
+          <div class="preview-placeholder"><span class="preview-icon">◎</span><strong>Your camera view appears here</strong><span>Start detection to enable your camera</span></div>
+          <div class="zones"><span>Left</span><span>Centre</span><span>Right</span></div>
+        </div>
+        <p class="preview-caption">Highlights show recognised objects, not distance or a safe route.</p>
+      </section>
+      <section class="control-card" aria-labelledby="controls-title">
+        <p class="eyebrow">YOUR SESSION</p>
+        <h2 id="controls-title">Ready when you are.</h2>
+        <p class="control-copy">Allow camera access, then wait for the detection model to load.</p>
+        <button id="toggle" type="button" aria-pressed="false" aria-describedby="status">Start detection</button>
+        <p id="status" role="status">Ready to start.</p>
+        <div class="feedback"><h3>Detection feedback</h3><p id="warning" aria-live="off">Detection inactive.</p></div>
+        <p class="privacy-note"><span aria-hidden="true">↳</span> Camera frames are processed on your device. Internet is needed to download the libraries and model.</p>
+      </section>
+    </div>
+    <section class="steps" aria-label="How to try the demo">
+      <article><span class="step-number">01</span><h2>Stay stationary</h2><p>Use a stable position and keep your usual mobility aid with you.</p></article>
+      <article><span class="step-number">02</span><h2>Show an object</h2><p>Try a chair or a person in the left, centre, and right camera zones.</p></article>
+      <article><span class="step-number">03</span><h2>Watch and listen</h2><p>Qualifying objects trigger a caution. No detection does not mean a clear path.</p></article>
+    </section>
+    <footer>Built for exploration. <span>Not a certified safety or navigation tool.</span></footer>
+  </main>
+</body>
+</html>
