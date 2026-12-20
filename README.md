@@ -51,7 +51,9 @@ tests/app.test.cjs         Session lifecycle and feedback regression tests
 
 ## Deploy
 
-For Vercel, import this repository and use the repository root as **Root Directory**. Choose **Other** as the framework preset, leave the build command empty, and serve the repository root. No environment variables are required. The included `vercel.json` permits same-origin camera access and disables microphone access.
+For Vercel, import this repository and leave **Root Directory** empty to use the repository root. The included `vercel.json` explicitly selects **Other** as the framework preset, skips install and build commands, and serves `.` as the output directory. It also permits same-origin camera access and disables microphone access. No environment variables are required.
+
+After changing these settings, deploy the latest commit to Production. In the deployment's **Resources** tab, confirm that `index.html`, `style.css`, and `app.js` exist before sharing the live link. A **Ready** status alone does not guarantee files were published. If Resources is empty, inspect the build logs for root-directory or empty-output warnings; confirm the root setting is blank and the deployed commit contains the app files and `vercel.json` at its root.
 
 Other static hosts can serve the repository root over HTTPS. No server-side application is required.
 
